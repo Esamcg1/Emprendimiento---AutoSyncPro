@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoSyncPro | Gestión Automotriz Inteligente</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de Navegación -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo">
+        <!-- Reemplaza el span por <img src="logo.png" alt="Logo AutoSyncPro"> si ya tienes imagen -->
+        AutoSync<span>Pro</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+      <nav id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#inicio">1. Inicio</a></li>
+          <li><a href="#problema">2. Problema</a></li>
+          <li><a href="#descripcion">3. Proyecto</a></li>
+          <li><a href="#canvas">4. Canvas</a></li>
+          <li><a href="#marketing">5. Marketing</a></li>
+          <li><a href="#pitch">6. Pitch</a></li>
+          <li><a href="#conclusiones">7. Conclusiones</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECCIÓN 1: Inicio y presentación del emprendedor(es) -->
+    <section id="inicio" class="section hero-section">
+      <div class="container">
+        <span class="badge">Proyecto Empresarial • Ingeniería, Industria y Tecnología</span>
+        <h1>AutoSyncPro</h1>
+        <p class="subtitle">Plataforma integral para la automatización de talleres automotrices: cotizaciones, facturación, control de tareas y gestión de clientes en un solo lugar.</p>
+
+        <div class="grid-2 team-block">
+          <div class="card profile-card">
+            <img src="/AutoSyncProcEmprendimiento/src/img/logo_autosync.png" alt="Foto del emprendedor" class="avatar">
+            <div>
+              <h3>Elias Gomez</h3>
+              <p class="role">Fundador & Desarrollador</p>
+              <p><strong>Biografía:</strong> Estudiante de Ingeniería en la Universidad Da Vinci de Guatemala. Apasionado por el desarrollo de software, la optimización de procesos operativos y el sector automotriz.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Motivación del Proyecto</h3>
+            <p><strong>Problema detectado:</strong> Al observar la operación diaria de talleres mecánicos locales, notamos que la mayoría sigue gestionando órdenes de trabajo en libretas, hojas de cálculo aisladas y mensajes de WhatsApp desorganizados.</p>
+            <p><strong>Inspiración:</strong> Crear una herramienta accesible y rápida que digitalice el flujo operativo del taller, eliminando errores en cobros y mejorando la confianza del cliente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: Problema u oportunidad detectada -->
+    <section id="problema" class="section alt-bg">
+      <div class="container">
+        <h2>2. Problema u Oportunidad Detectada</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Situación Identificada</h3>
+            <p>Los talleres pequeños y medianos pierden hasta un 25% de tiempo administrativo elaborando cotizaciones manuales, buscando historial de vehículos y conciliando facturas pendientes.</p>
+          </div>
+          <div class="card">
+            <h3>Necesidad del Mercado</h3>
+            <p>Los dueños de talleres necesitan controlar en tiempo real qué mecánico atiende cada vehículo, qué repuestos se usaron y emitir facturas o cotizaciones profesionales en segundos.</p>
+          </div>
+          <div class="card">
+            <h3>Justificación y Datos</h3>
+            <p>El parque vehicular en Guatemala crece a un ritmo superior al 8% anual, incrementando la demanda de mantenimiento preventivo y correctivo.</p>
+            <p class="source"><em>Fuente: Superintendencia de Administración Tributaria (SAT) - Parque Vehicular Activo, 2025.</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: Descripción del proyecto -->
+    <section id="descripcion" class="section">
+      <div class="container">
+        <h2>3. Descripción del Proyecto</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Propósito y Solución</h3>
+            <p><strong>AutoSyncPro</strong> es un software SaaS (Software como Servicio) diseñado para centralizar la administración operativa y financiera de centros de servicio automotriz.</p>
+            <ul class="clean-list">
+              <li><strong>Necesidad que resuelve:</strong> Elimina el desorden en órdenes de servicio, retrasos en cotizaciones y fugas de dinero por trabajos no facturados.</li>
+              <li><strong>Valor diferencial:</strong> Interfaz intuitiva sin curva de aprendizaje compleja, generación automática de cotizaciones a factura en un clic y notificaciones automáticas de estado al cliente.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Público Objetivo (Cliente Ideal)</h3>
+            <p><strong>Perfil:</strong> Propietarios y jefes de taller de mecánica general, enderezado y pintura, o electromecánica con 2 a 15 bahías de trabajo en zonas urbanas.</p>
+            <div class="empathy-box">
+              <p><strong>Mapa de Empatía Rápido:</strong></p>
+              <ul class="clean-list">
+                <li><strong>Piensa y siente:</strong> Estrés por reclamos de clientes y falta de control sobre las ganancias reales.</li>
+                <li><strong>Frustraciones:</strong> Sistemas actuales muy caros, lentos o difíciles de usar para los mecánicos.</li>
+                <li><strong>Deseos:</strong> Tener el control total del taller desde su teléfono o computadora.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card prototype-box">
+          <h3>Prototipo de la Plataforma</h3>
+          <p>Vista previa del tablero principal de gestión de órdenes, cotizaciones y facturación.</p>
+          <img src="/AutoSyncProcEmprendimiento/src/img/prototipo_auto_sync.png" alt="Prototipo de AutoSyncPro" class="responsive-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="canvas" class="section alt-bg">
+      <div class="container">
+        <h2>4. Modelo de Negocio Canvas</h2>
+        <p class="section-intro">Estructura estratégica de generación de valor, canales, clientes y rentabilidad de AutoSyncPro.</p>
+        <div class="card canvas-container">
+          <img src="/AutoSyncProcEmprendimiento/src/img/modelo_canvas_autosync.png" alt="Modelo de Negocio Canvas AutoSyncPro" class="responsive-img">
+          <p class="caption">Lienzo Canvas de AutoSyncPro. <a href="#" target="_blank" rel="noopener">Ver enlace externo en alta resolución</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: Estrategia de comunicación y marketing -->
+    <section id="marketing" class="section">
+      <div class="container">
+        <h2>5. Estrategia de Comunicación y Marketing</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>¿A quién se dirige?</h3>
+            <p>Dueños y administradores de talleres automotrices independientes y multiservicio (hombres y mujeres de 28 a 55 años) que buscan modernizar su negocio.</p>
+          </div>
+          <div class="card">
+            <h3>¿Cómo se dará a conocer?</h3>
+            <p>Mediante demostraciones gratuitas en vivo ("Prueba 14 días sin costo"), contenido educativo sobre rentabilidad de talleres y visitas directas a zonas automotrices clave.</p>
+          </div>
+          <div class="card">
+            <h3>Medios a Utilizar</h3>
+            <ul class="clean-list">
+              <li><strong>Redes Sociales:</strong> Facebook Ads y TikTok con videos cortos mostrando el antes y después de organizar un taller.</li>
+              <li><strong>WhatsApp Business:</strong> Atención directa y envío de cotizaciones de suscripción.</li>
+              <li><strong>Alianzas:</strong> Distribuidores de repuestos y lubricantes locales.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 6: Pitch en video -->
+    <section id="pitch" class="section alt-bg">
+      <div class="container">
+        <h2>6. Pitch en Video</h2>
+        <p class="section-intro">Presentación ejecutiva de AutoSyncPro (Duración máxima: 5 minutos).</p>
+        <div class="card video-card">
+          <div class="video-wrapper">
+            <!-- Reemplaza el enlace src con el link EMBED de tu video en YouTube o Google Drive -->
+            <iframe 
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+              title="Pitch AutoSyncPro" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 7: Conclusiones -->
+    <section id="conclusiones" class="section">
+      <div class="container">
+        <h2>7. Conclusiones</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Principales Hallazgos</h3>
+            <p>La digitalización en el sector automotriz local es baja debido a que las herramientas existentes son costosas o complejas, no por falta de interés de los dueños de talleres.</p>
+          </div>
+          <div class="card">
+            <h3>Viabilidad del Proyecto</h3>
+            <p><strong>Técnica y Operativa:</strong> Alta, al basarse en tecnología web en la nube de bajo costo de mantenimiento. <strong>Comercial:</strong> Modelo de suscripción mensual accesible frente al ahorro de tiempo que genera.</p>
+          </div>
+          <div class="card">
+            <h3>Aprendizajes Obtenidos</h3>
+            <p>Validar la idea con usuarios reales antes de programar funciones complejas permite enfocarse en lo que realmente genera valor diario: cotizar rápido y cobrar sin errores.</p>
+          </div>
+          <div class="card">
+            <h3>Proyecciones Futuras</h3>
+            <p>Integrar facturación electrónica directa (FEL en Guatemala), recordatorios automáticos por WhatsApp para cambios de aceite y un módulo de inventario de repuestos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>AutoSyncPro</strong> — Proyecto Empresarial | Universidad Da Vinci de Guatemala (2026)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
